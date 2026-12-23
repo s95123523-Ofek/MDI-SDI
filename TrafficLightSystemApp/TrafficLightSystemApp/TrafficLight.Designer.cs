@@ -35,6 +35,7 @@
             this.Start = new System.Windows.Forms.Button();
             this.Stop = new System.Windows.Forms.Button();
             this.timer = new System.Windows.Forms.Timer(this.components);
+            this.Reset = new System.Windows.Forms.Button();
             this.SuspendLayout();
             // 
             // Red
@@ -83,20 +84,31 @@
             // 
             // timer
             // 
-            this.timer.Interval = 2000;
+            this.timer.Interval = 1000;
             this.timer.Tick += new System.EventHandler(this.timer_Tick);
             // 
-            // MainForm
+            // Reset
+            // 
+            this.Reset.Location = new System.Drawing.Point(598, 308);
+            this.Reset.Name = "Reset";
+            this.Reset.Size = new System.Drawing.Size(123, 61);
+            this.Reset.TabIndex = 5;
+            this.Reset.Text = "Reset";
+            this.Reset.UseVisualStyleBackColor = true;
+            this.Reset.Click += new System.EventHandler(this.Reset_Click);
+            // 
+            // TrafficLight
             // 
             this.AutoScaleDimensions = new System.Drawing.SizeF(6F, 13F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
             this.ClientSize = new System.Drawing.Size(800, 450);
+            this.Controls.Add(this.Reset);
             this.Controls.Add(this.Stop);
             this.Controls.Add(this.Start);
             this.Controls.Add(this.Green);
             this.Controls.Add(this.Yellow);
             this.Controls.Add(this.Red);
-            this.Name = "MainForm";
+            this.Name = "TrafficLight";
             this.Text = "Form1";
             this.ResumeLayout(false);
 
@@ -110,6 +122,7 @@
         private System.Windows.Forms.Button Start;
         private System.Windows.Forms.Button Stop;
         private System.Windows.Forms.Timer timer;
+        private System.Windows.Forms.Button Reset;
     }
 }
 
